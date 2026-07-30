@@ -1,0 +1,5 @@
+--[[
+	WARNING: Heads up! This script has not been verified by ScriptBlox. Use at your own risk!
+]]
+local fakeban = "You have been permanently banned." game.Players.LocalPlayer:Kick(fakeban) 
+-- Yes, I know this code is simple. But there are people who don't know how to use
